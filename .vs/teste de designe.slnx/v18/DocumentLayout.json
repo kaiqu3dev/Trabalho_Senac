@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Kaique Curso\\TesteJogo\\teste de designe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81185EB0-FFAC-1D02-FCAA-815751066E05}|teste de designe\\teste de designe.csproj|c:\\users\\admin\\desktop\\kaique curso\\testejogo\\teste de designe\\teste de designe\\paginaagendamentodoula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{81185EB0-FFAC-1D02-FCAA-815751066E05}|teste de designe\\teste de designe.csproj|solutionrelative:teste de designe\\paginaagendamentodoula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81185EB0-FFAC-1D02-FCAA-815751066E05}|teste de designe\\teste de designe.csproj|C:\\Users\\Admin\\Desktop\\Kaique Curso\\TesteJogo\\teste de designe\\teste de designe\\paginaagendamentofurohumanizado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{81185EB0-FFAC-1D02-FCAA-815751066E05}|teste de designe\\teste de designe.csproj|solutionrelative:teste de designe\\paginaagendamentofurohumanizado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaginaAgendamentoFuroHumanizado.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Kaique Curso\\TesteJogo\\teste de designe\\teste de designe\\PaginaAgendamentoFuroHumanizado.cs",
+              "RelativeDocumentMoniker": "teste de designe\\PaginaAgendamentoFuroHumanizado.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Kaique Curso\\TesteJogo\\teste de designe\\teste de designe\\PaginaAgendamentoFuroHumanizado.cs [Projeto]",
+              "RelativeToolTip": "teste de designe\\PaginaAgendamentoFuroHumanizado.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T15:42:38.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaginaAgendamentoDoula.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Kaique Curso\\TesteJogo\\teste de designe\\teste de designe\\PaginaAgendamentoDoula.cs",
+              "RelativeDocumentMoniker": "teste de designe\\PaginaAgendamentoDoula.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Kaique Curso\\TesteJogo\\teste de designe\\teste de designe\\PaginaAgendamentoDoula.cs [Projeto]",
+              "RelativeToolTip": "teste de designe\\PaginaAgendamentoDoula.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T15:42:05.948Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\bin\Debug\net10.0-windows\teste de designe.exe
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\bin\Debug\net10.0-windows\teste de designe.deps.json
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\bin\Debug\net10.0-windows\teste de designe.runtimeconfig.json
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\bin\Debug\net10.0-windows\teste de designe.dll
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\bin\Debug\net10.0-windows\teste de designe.pdb
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste_de_designe.Form1.resources
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste_de_designe.Properties.Resources.resources
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.AssemblyInfo.cs
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.dll
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\refint\teste de designe.dll
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.pdb
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.genruntimeconfig.cache
+C:\Users\Admin\Desktop\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\ref\teste de designe.dll
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\bin\Debug\net10.0-windows\teste de designe.exe
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\bin\Debug\net10.0-windows\teste de designe.deps.json
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\bin\Debug\net10.0-windows\teste de designe.runtimeconfig.json
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\bin\Debug\net10.0-windows\teste de designe.dll
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\bin\Debug\net10.0-windows\teste de designe.pdb
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste_de_designe.Properties.Resources.resources
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.dll
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\refint\teste de designe.dll
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.pdb
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste de designe.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\ref\teste de designe.dll
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste_de_designe.PaginaInformativa.resources
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste_de_designe.PaginaLogin.resources
+C:\Users\Admin\Desktop\Kaique Curso\TesteJogo\teste de designe\teste de designe\obj\Debug\net10.0-windows\teste_de_designe.TelaDeCadastro.resources
